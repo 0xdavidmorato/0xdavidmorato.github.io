@@ -96,15 +96,15 @@ nav .nav-cta{padding:.75rem 1rem;color:#fff;background:linear-gradient(135deg,va
 .stats dt{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .stats dd{margin:0;font-size:1.3rem;font-weight:800;letter-spacing:-.03em}
 .project-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
-.project-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:400px;padding:1.3rem;overflow:hidden;border:1px solid rgba(184,148,255,.35);transition:transform .25s,box-shadow .25s}
+.project-card{position:relative;display:flex;flex-direction:column;min-height:400px;padding:1.3rem;overflow:hidden;border:1px solid rgba(184,148,255,.35);transition:transform .25s,box-shadow .25s}
 .project-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,10,20,.96) 35%,rgba(12,10,20,.3) 70%,transparent)}
-.project-card>*{position:relative}
+.project-card>*{position:relative}.project-card>div{margin-top:auto}
 .project-card:hover{transform:translateY(-6px);box-shadow:0 0 26px rgba(139,92,246,.2)}
 .project-card p{margin-bottom:.3rem;font:700 .65rem var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--violet-soft)}
 .project-card h3{margin-bottom:.5rem;font-size:1.7rem}
 .project-card .desc{display:block;margin-bottom:.8rem;font-size:.88rem;line-height:1.45;color:var(--muted)}
 .visit{font-style:italic;font-size:.9rem}
-.project-preview{position:absolute;left:16px;right:16px;top:16px;height:170px;display:flex;flex-direction:column;justify-content:space-between;padding:1rem;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:rgba(10,8,18,.25)}
+.project-preview{flex:0 0 auto;height:170px;margin-bottom:1.4rem;display:flex;flex-direction:column;justify-content:space-between;padding:1rem;border-radius:16px;border:1px solid rgba(255,255,255,.2);background:rgba(10,8,18,.25)}
 .preview-pill{align-self:flex-start;padding:.3rem .55rem;border:1px solid rgba(255,255,255,.24);border-radius:999px;font:700 .56rem var(--font);letter-spacing:.1em;text-transform:uppercase}
 .project-preview strong{font:800 clamp(1.2rem,1.8vw,2rem)/.9 var(--font);letter-spacing:-.06em;text-transform:uppercase}
 .preview-lines{position:relative;display:block;height:56px;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(180deg,rgba(255,255,255,.08),transparent);overflow:hidden}
