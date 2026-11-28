@@ -20,4 +20,14 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://0xdavidmorato.github.io/projetos/dm-aoi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://0xdavidmorato.github.io/en/projects/dm-aoi/"/>
   </url>
+  <url>
+    <loc>https://0xdavidmorato.github.io/projetos/tangle/</loc><lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://0xdavidmorato.github.io/projetos/tangle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://0xdavidmorato.github.io/en/projects/tangle/"/>
+  </url>
+  <url>
+    <loc>https://0xdavidmorato.github.io/en/projects/tangle/</loc><lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://0xdavidmorato.github.io/projetos/tangle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://0xdavidmorato.github.io/en/projects/tangle/"/>
+  </url>
 </urlset>

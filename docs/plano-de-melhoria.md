@@ -130,4 +130,5 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 - [x] Versão em inglês publicada (PR #5).
 - [x] Capturas reais de Tangle, SpeakFlow, DrinkDrips e Inglês com Música nos cards (renderizados localmente a partir dos repositórios); SpeakFlow adicionado como projeto; descrições corrigidas.
 - [x] Captura do ITED e link público do SpeakFlow.
+- [x] Case study do Tangle (PT e EN) com capturas da rede, de um conceito e de um quiz.
 - [ ] Próximo: analytics, Google Search Console.
