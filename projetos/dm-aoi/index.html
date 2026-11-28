@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d0a16">
+    <title>DM-AOI — Automação de Orçamentos ITED | David Morato</title>
+    <meta name="description" content="Case study: o DM-AOI é um sistema em Python que gera propostas comerciais de obras ITED em minutos. Mais de 500 propostas em 2026 e 4 722 testes automatizados.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://0xdavidmorato.github.io/projetos/dm-aoi/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="David Morato">
+    <meta property="og:title" content="DM-AOI — de semanas a minutos por proposta">
+    <meta property="og:description" content="Sistema em Python que automatiza orçamentos de obras de telecomunicações. Case study de David Morato.">
+    <meta property="og:url" content="https://0xdavidmorato.github.io/projetos/dm-aoi/">
+    <meta property="og:image" content="https://0xdavidmorato.github.io/assets/projetos/aoi-materiais.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../assets/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="../../styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DM-AOI — Automação de Orçamentos ITED",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows",
+        "softwareVersion": "9.12.20",
+        "author": {"@type": "Person", "name": "David Morato", "url": "https://0xdavidmorato.github.io/"},
+        "description": "Sistema desktop em Python que gera propostas comerciais de obras ITED a partir de mapas de quantidades e cotações de fornecedores."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+    <header class="site-header" data-header>
+      <a class="brand" href="../../" aria-label="David Morato — página inicial"><img class="brand-logo" src="../../assets/logo-david.webp" alt="David Morato" width="840" height="211"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal"><span class="sr-only">Abrir menu</span><span></span><span></span></button>
+      <nav id="menu-principal" aria-label="Navegação principal">
+        <a href="../../#servicos">Serviços</a>
+        <a href="../../#projetos">Projetos</a>
+        <a href="../../#faq">FAQ</a>
+        <a class="nav-cta" href="../../#contacto">Pedir orçamento</a>
+      </nav>
+    </header>
+
+    <main id="conteudo" class="section">
+      <section class="case-hero">
+        <a class="back-link" href="../../#projetos">← Todos os projetos</a>
+        <p class="eyebrow"><span></span> Case study · Sistema em Python</p>
+        <h1>DM-AOI: propostas de obra que levavam <em>semanas</em>, agora em minutos.</h1>
+        <p class="lede">Um sistema que lê os documentos de uma obra de telecomunicações e gera a proposta comercial completa: materiais, mão de obra, deslocações e margens, com cada valor rastreável até à sua origem.</p>
+        <dl class="case-meta">
+          <div><dt>Setor</dt><dd>Telecomunicações (ITED)</dd></div>
+          <div><dt>Tipo</dt><dd>Aplicação desktop Windows</dd></div>
+          <div><dt>Tecnologia</dt><dd>Python · SQLite · Excel · PDF</dd></div>
+          <div><dt>Estado</dt><dd>Em produção desde 2026</dd></div>
+        </dl>
+      </section>
+
+      <figure class="shot">
+        <img src="../../assets/projetos/aoi-materiais.webp" width="1440" height="900" alt="DM-AOI: ecrã Nova proposta com a lista de materiais e custos (dados fictícios)">
+        <figcaption>Nova proposta: a lista de materiais com quantidades e custos. Todas as capturas usam dados fictícios.</figcaption>
+      </figure>
+
+      <section class="prose">
+        <h2>O problema</h2>
+        <div class="prose-body">
+          <p>Em Portugal, as obras de telecomunicações em edifícios (ITED) chegam com um mapa de quantidades e cotações de vários fornecedores, cada um no seu formato de Excel ou PDF. Montar uma proposta exigia um profissional especializado a cruzar referências, converter unidades, calcular dias de equipa e deslocações e conferir tudo à mão.</p>
+          <p>O resultado: <strong>cada proposta podia levar semanas</strong>, e qualquer erro de quantidade ou preço saía caro.</p>
+        </div>
+      </section>
+
+      <section class="prose">
+        <h2>A solução</h2>
+        <div class="prose-body">
+          <p>Desenvolvi o DM-AOI, um sistema em Python que automatiza o processo do princípio ao fim, sem esconder nada ao utilizador.</p>
+          <ul class="feature-list">
+            <li><strong>Lê os documentos reais</strong><span>Mapas de quantidades, cotações em Excel e PDF de vários fornecedores, catálogos e desenhos CAD.</span></li>
+            <li><strong>Encontra os artigos certos</strong><span>Faz o cruzamento técnico entre o pedido e os artigos cotados, com equivalências e alternativas comparáveis.</span></li>
+            <li><strong>Calcula a mão de obra</strong><span>Dias de equipa pela produtividade real de cada serviço (cablagem, fibra, certificações, bastidores), respeitando decisões manuais.</span></li>
+            <li><strong>Gera a proposta final</strong><span>Documento com a identidade da empresa, em Excel com fórmulas, mais um orçamento interno com custos e margens.</span></li>
+            <li><strong>Gere revisões</strong><span>Central de propostas, revisões com o original preservado, comparação e conferência antes de emitir.</span></li>
+            <li><strong>Nunca inventa</strong><span>Dados ambíguos ficam bloqueados para revisão humana, com a evidência de onde veio cada valor.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="two-shots">
+        <figure class="shot">
+          <img src="../../assets/projetos/aoi-servicos.webp" width="1440" height="900" alt="DM-AOI: seleção dos serviços de montagem e conectorização (dados fictícios)" loading="lazy">
+          <figcaption>Seleção dos serviços: os dias são calculados pela produtividade de cada um.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../../assets/projetos/aoi-proposta.webp" width="1100" height="680" alt="Proposta gerada pelo DM-AOI com mão de obra por dia-equipa e total da solução (dados fictícios)" loading="lazy">
+          <figcaption>Proposta gerada: mão de obra por dia-equipa e total da solução, com a empresa e o cliente fictícios.</figcaption>
+        </figure>
+      </div>
+
+      <section class="prose">
+        <h2>O resultado</h2>
+        <div class="prose-body">
+          <div class="result-grid">
+            <div><strong>minutos</strong><span>para gerar uma proposta que levava semanas</span></div>
+            <div><strong>500+</strong><span>propostas geradas em 2026</span></div>
+            <div><strong>~50</strong><span>obras orçamentadas pelo sistema</span></div>
+            <div><strong>4 722</strong><span>testes automatizados, sem falhas</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="prose">
+        <h2>Como foi construído</h2>
+        <div class="prose-body">
+          <p>O DM-AOI tem cerca de 110 mil linhas de Python. Foi desenvolvido com agentes de IA dentro de um processo de engenharia rigoroso: cada versão tem notas de alteração, um relatório de validação e aprovação humana antes de ser publicada.</p>
+          <p>É distribuído como executável para Windows e pode ser configurado para outras empresas do setor: identidade, margens, tarifas, produtividades e catálogos de fornecedores.</p>
+          <ul class="stack">
+            <li>Python</li><li>Tkinter</li><li>SQLite</li><li>openpyxl</li><li>Leitura de PDF</li><li>ezdxf (CAD)</li><li>pytest</li><li>PyInstaller</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">E o seu negócio?</p>
+          <h2>Ainda faz orçamentos à mão?</h2>
+          <p>Se a sua empresa é de telecomunicações, o DM-AOI pode ser configurado para si. Se é de outro setor (construção, eletricidade, instalações, serviços), posso criar uma automação à medida do seu processo.</p>
+        </div>
+        <div class="quote-form">
+          <a class="button primary" href="https://wa.me/351913730230?text=Ol%C3%A1%20David%2C%20vi%20o%20case%20study%20do%20DM-AOI%20e%20gostaria%20de%20automatizar%20os%20meus%20or%C3%A7amentos." target="_blank" rel="noopener noreferrer">Falar no WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button ghost" href="mailto:0xdavidmorato@gmail.com?subject=Automa%C3%A7%C3%A3o%20de%20or%C3%A7amentos">Enviar e-mail</a>
+          <p class="form-note">Resposta com os próximos passos e, se fizer sentido, um orçamento.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="../../" aria-label="Voltar à página inicial"><img class="brand-logo" src="../../assets/logo-david.webp" alt="David Morato" width="840" height="211" loading="lazy"></a>
+      <p>© <span data-year>2026</span> David Morato · Europa e Brasil</p>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/351913730230" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="mailto:0xdavidmorato@gmail.com">E-mail</a></li>
+        <li><a href="https://github.com/0xdavidmorato" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/351913730230?text=Ol%C3%A1%20David%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Falar com David no WhatsApp">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.5-.3Z"/></svg>
+    </a>
+    <script src="../../script.js" defer></script>
+  </body>
+</html>

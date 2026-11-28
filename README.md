@@ -18,7 +18,7 @@ O workflow de CI valida a sintaxe do JavaScript e o HTML a cada pull request e p
 
 O repositório é adequado para GitHub Pages com a opção **Deploy from a branch**, selecionando main e a pasta / (root). Não existe build: o GitHub Pages publica os ficheiros da raiz.
 
-O antigo endpoint PHP foi removido porque o GitHub Pages não executa PHP. O contacto é feito por ligação mailto; caso seja necessário um formulário, adicionar um serviço de backend ou endpoint de formulário antes de o publicar.
+O antigo endpoint PHP foi removido porque o GitHub Pages não executa PHP. O pedido de orçamento não precisa de backend: o formulário compõe a mensagem e abre o WhatsApp; o e-mail fica como alternativa.
 
 ## Workflow de Git e GitHub
 
@@ -32,12 +32,14 @@ Recomendação para as configurações do repositório: proteger main, exigir pu
 
 ## Estrutura
 
-- index.html — conteúdo, semântica e metadados SEO
-- styles.css — design responsivo e animações
-- script.js — navegação mobile e animações de entrada
-- assets/ — fotografia e imagens reutilizadas dos projetos
-- .github/workflows/validate.yml — validação contínua
-- robots.txt, sitemap.xml, favicon.svg — descoberta e identidade básica
+- index.html — página principal (serviços, projetos, processo, sobre, FAQ, pedido de orçamento)
+- projetos/dm-aoi/index.html — case study do DM-AOI
+- styles.css — design responsivo partilhado por todas as páginas
+- script.js — navegação mobile e formulário de orçamento via WhatsApp
+- assets/ — logo, favicon, imagem OG, fotografia e capturas dos projetos (assets/projetos/, dados fictícios)
+- docs/ — plano de melhoria, case study e decisões
+- .github/workflows/validate.yml — validação contínua de todas as páginas
+- robots.txt, sitemap.xml — descoberta
 
 ## Conteúdo a completar
 
