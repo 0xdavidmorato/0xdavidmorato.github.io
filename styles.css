@@ -265,3 +265,13 @@ nav .lang-switch{padding:.45rem .6rem;border:1px solid var(--line);border-radius
 nav a.lang-switch:after{display:none}
 nav .lang-switch:hover{border-color:var(--violet-soft)}
 @media(max-width:760px){nav .lang-switch{align-self:flex-start;margin:.4rem 1rem}}
+/* Project thumbnails */
+.project-grid{grid-template-columns:repeat(6,1fr)}
+.project-grid>*{grid-column:span 2}
+.project-grid>.wide{grid-column:span 3}
+.project-card{min-height:0}
+.project-thumb{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:1.3rem;border:1px solid rgba(255,255,255,.16);border-radius:12px;transition:transform .4s}
+.project-card:hover .project-thumb{transform:scale(1.015)}
+.speakflow{background:linear-gradient(135deg,#120a22,#1d1036 45%,#2c1658)}
+@media(max-width:1100px){.project-grid>*,.project-grid>.wide{grid-column:span 3}.project-grid>.ited{grid-column:span 6}}
+@media(max-width:760px){.project-grid{grid-template-columns:1fr}.project-grid>*,.project-grid>.wide,.project-grid>.ited{grid-column:auto}}
