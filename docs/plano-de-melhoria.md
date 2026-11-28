@@ -115,11 +115,14 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 - **Mercado:** Europa toda + Brasil. A página principal fica em português neutro (sem marcas fortes de pt-PT ou pt-BR) e ganha versão em inglês (`/en/`) para o resto da Europa, que deixa de ser "escala" e passa a ser prioridade da Fase 1–2. Considerar espanhol mais tarde.
 - **Público:** pequenas empresas, startups, empresas, restaurantes, barbearias, academias, empreiteiros, eletricistas, prestadores de serviços e profissionais liberais. A copy deve usar exemplos concretos destes segmentos (agendamento, orçamentos, cardápio/menu, captação de pedidos via WhatsApp).
 - **ITED:** modelo estrutural de landing page para empresas e profissionais de telecomunicações/ITED. Deve aparecer como **template por nicho**, o que abre uma oferta escalável: landing pages modelo por segmento (barbearia, restaurante, eletricista...).
+- **Resultados DM-AOI:** proposta de semanas para minutos; 500+ propostas e ~50 obras em 2026; usado na BBIP (empresa onde David trabalha) e configurável para outras empresas do ramo. Código local: só descrição e capturas.
 - **Sistema Python:** DM-AOI (`0xdavidmorato/ited-orcamentos`), app desktop de automação de orçamentos ITED. Case study principal; rascunho em [`case-study-dm-aoi.md`](case-study-dm-aoi.md).
-- **Contactos:** e-mail, WhatsApp e GitHub. Falta o número de WhatsApp.
+- **Contactos:** e-mail, WhatsApp (+351 913 730 230) e GitHub.
 - **Preço:** só "Pedir orçamento".
 
 ## 6. Estado
 
 - [x] Fase 0: contraste do cartão "Na prática", logo em WebP (783 KB → 54 KB), favicon e apple-touch-icon com o monograma DM, fonte sem `@import`, cartão OG 1200×630, JSON-LD (Person + ProfessionalService), links no footer, ícones antigos removidos. A home agora transfere cerca de 140 KB.
-- [ ] Fase 1: em seguida.
+- [x] Fase 1: novo hero e posicionamento, secções Serviços (3 ofertas), Projetos (DM-AOI em destaque + ITED, Tangle, DrinkDrips, Music), Processo, Sobre, FAQ e Pedir orçamento (formulário que abre o WhatsApp com a mensagem pronta, e-mail, GitHub), botão flutuante de WhatsApp, português neutro.
+- [x] Fase 2 (parcial): case study `/projetos/dm-aoi/` com capturas reais do sistema geradas com dados fictícios.
+- [ ] Próximo: versão em inglês (`/en/`), case study do ITED com captura, screenshots reais de Tangle/DrinkDrips/Music, analytics.
