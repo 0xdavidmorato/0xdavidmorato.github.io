@@ -260,3 +260,8 @@ footer .brand-logo{width:180px}
   .proof li{display:flex;align-items:baseline;gap:.7rem}
   .result-grid,.case-meta,.stats{grid-template-columns:1fr}
 }
+/* Language switch */
+nav .lang-switch{padding:.45rem .6rem;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+nav a.lang-switch:after{display:none}
+nav .lang-switch:hover{border-color:var(--violet-soft)}
+@media(max-width:760px){nav .lang-switch{align-self:flex-start;margin:.4rem 1rem}}

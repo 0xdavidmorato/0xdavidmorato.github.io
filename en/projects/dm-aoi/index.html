@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d0a16">
+    <title>DM-AOI — ITED Quote Automation | David Morato</title>
+    <meta name="description" content="Case study: DM-AOI is a Python system that generates commercial proposals for telecoms building projects in minutes. 500+ proposals in 2026 and 4,722 automated tests.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://0xdavidmorato.github.io/en/projects/dm-aoi/">
+    <link rel="alternate" hreflang="pt" href="https://0xdavidmorato.github.io/projetos/dm-aoi/">
+    <link rel="alternate" hreflang="en" href="https://0xdavidmorato.github.io/en/projects/dm-aoi/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="David Morato">
+    <meta property="og:title" content="DM-AOI — from weeks to minutes per proposal">
+    <meta property="og:description" content="A Python system that automates quotes for telecoms building projects. Case study by David Morato.">
+    <meta property="og:url" content="https://0xdavidmorato.github.io/en/projects/dm-aoi/">
+    <meta property="og:image" content="https://0xdavidmorato.github.io/assets/projetos/aoi-materiais.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../../../assets/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="../../../styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DM-AOI — ITED Quote Automation",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows",
+        "softwareVersion": "9.12.20",
+        "author": {"@type": "Person", "name": "David Morato", "url": "https://0xdavidmorato.github.io/en/"},
+        "description": "A Python desktop system that generates commercial proposals for ITED telecoms projects from bills of quantities and supplier quotes."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header" data-header>
+      <a class="brand" href="../../" aria-label="David Morato — home"><img class="brand-logo" src="../../../assets/logo-david.webp" alt="David Morato" width="840" height="211"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-menu"><span class="sr-only">Open menu</span><span></span><span></span></button>
+      <nav id="main-menu" aria-label="Main navigation">
+        <a href="../../#services">Services</a>
+        <a href="../../#projects">Projects</a>
+        <a href="../../#faq">FAQ</a>
+        <a class="lang-switch" href="../../../projetos/dm-aoi/" hreflang="pt" lang="pt">PT</a>
+        <a class="nav-cta" href="../../#contact">Get a quote</a>
+      </nav>
+    </header>
+
+    <main id="content" class="section">
+      <section class="case-hero">
+        <a class="back-link" href="../../#projects">← All projects</a>
+        <p class="eyebrow"><span></span> Case study · Python system</p>
+        <h1>DM-AOI: project proposals that took <em>weeks</em>, now done in minutes.</h1>
+        <p class="lede">A system that reads the documents of a telecoms building project and produces the complete commercial proposal (materials, labour, travel and margins), with every figure traceable to its source.</p>
+        <dl class="case-meta">
+          <div><dt>Industry</dt><dd>Telecoms (ITED, Portugal)</dd></div>
+          <div><dt>Type</dt><dd>Windows desktop application</dd></div>
+          <div><dt>Technology</dt><dd>Python · SQLite · Excel · PDF</dd></div>
+          <div><dt>Status</dt><dd>In production since 2026</dd></div>
+        </dl>
+      </section>
+
+      <figure class="shot">
+        <img src="../../../assets/projetos/aoi-materiais.webp" width="1440" height="900" alt="DM-AOI: New proposal screen with the list of materials and costs (sample data)">
+        <figcaption>New proposal: the list of materials with quantities and costs. All screenshots use sample data; the interface is in Portuguese.</figcaption>
+      </figure>
+
+      <section class="prose">
+        <h2>The problem</h2>
+        <div class="prose-body">
+          <p>In Portugal, telecoms infrastructure projects in buildings (ITED) arrive with a bill of quantities and quotes from several suppliers, each in its own Excel or PDF format. Building a proposal required a specialist to cross-reference part numbers, convert units, estimate crew days and travel, and check everything by hand.</p>
+          <p>The result: <strong>each proposal could take weeks</strong>, and any quantity or pricing mistake was expensive.</p>
+        </div>
+      </section>
+
+      <section class="prose">
+        <h2>The solution</h2>
+        <div class="prose-body">
+          <p>I built DM-AOI, a Python system that automates the process end to end without hiding anything from the user.</p>
+          <ul class="feature-list">
+            <li><strong>Reads the real documents</strong><span>Bills of quantities, Excel and PDF quotes from several suppliers, catalogues and CAD drawings.</span></li>
+            <li><strong>Finds the right items</strong><span>Technical matching between what's requested and what's quoted, with equivalents and comparable alternatives.</span></li>
+            <li><strong>Calculates labour</strong><span>Crew days based on the real productivity of each service (cabling, fibre, certification, racks), respecting manual decisions.</span></li>
+            <li><strong>Produces the final proposal</strong><span>A branded document in Excel with live formulas, plus an internal budget with costs and margins.</span></li>
+            <li><strong>Manages revisions</strong><span>A proposals hub, revisions that preserve the original, comparison and pre-issue checks.</span></li>
+            <li><strong>Never makes things up</strong><span>Ambiguous data is held for human review, with evidence of where each figure came from.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="two-shots">
+        <figure class="shot">
+          <img src="../../../assets/projetos/aoi-servicos.webp" width="1440" height="900" alt="DM-AOI: selecting installation and termination services (sample data)" loading="lazy">
+          <figcaption>Service selection: days are calculated from each service's productivity.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../../../assets/projetos/aoi-proposta.webp" width="1100" height="680" alt="Proposal generated by DM-AOI with labour per crew-day and solution total (sample data)" loading="lazy">
+          <figcaption>Generated proposal: labour per crew-day and solution total, for a sample company and client.</figcaption>
+        </figure>
+      </div>
+
+      <section class="prose">
+        <h2>The result</h2>
+        <div class="prose-body">
+          <div class="result-grid">
+            <div><strong>minutes</strong><span>to produce a proposal that used to take weeks</span></div>
+            <div><strong>500+</strong><span>proposals generated in 2026</span></div>
+            <div><strong>~50</strong><span>projects quoted through the system</span></div>
+            <div><strong>4,722</strong><span>automated tests, all passing</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="prose">
+        <h2>How it was built</h2>
+        <div class="prose-body">
+          <p>DM-AOI is around 110,000 lines of Python. It was developed with AI agents inside a rigorous engineering process: every release has change notes, a validation report and human approval before it ships.</p>
+          <p>It is distributed as a Windows executable and can be configured for other companies in the sector: branding, margins, rates, productivity and supplier catalogues.</p>
+          <ul class="stack">
+            <li>Python</li><li>Tkinter</li><li>SQLite</li><li>openpyxl</li><li>PDF parsing</li><li>ezdxf (CAD)</li><li>pytest</li><li>PyInstaller</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">What about your business?</p>
+          <h2>Still building quotes by hand?</h2>
+          <p>If you run a telecoms company, DM-AOI can be configured for you. If you're in another sector (construction, electrical, installations, services), I can build an automation around your own process.</p>
+        </div>
+        <div class="quote-form">
+          <a class="button primary" href="https://wa.me/351913730230?text=Hi%20David%2C%20I%20saw%20the%20DM-AOI%20case%20study%20and%20I%27d%20like%20to%20automate%20my%20quotes." target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button ghost" href="mailto:0xdavidmorato@gmail.com?subject=Quote%20automation">Send an email</a>
+          <p class="form-note">I'll reply with the next steps and, if it makes sense, a quote.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="../../" aria-label="Back to home"><img class="brand-logo" src="../../../assets/logo-david.webp" alt="David Morato" width="840" height="211" loading="lazy"></a>
+      <p>© <span data-year>2026</span> David Morato · Europe and Brazil</p>
+      <ul class="footer-links">
+        <li><a href="https://wa.me/351913730230" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="mailto:0xdavidmorato@gmail.com">Email</a></li>
+        <li><a href="https://github.com/0xdavidmorato" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+      </ul>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/351913730230?text=Hi%20David%2C%20I%27d%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" aria-label="Chat with David on WhatsApp">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.5-.3Z"/></svg>
+    </a>
+    <script src="../../../script.js" defer></script>
+  </body>
+</html>
