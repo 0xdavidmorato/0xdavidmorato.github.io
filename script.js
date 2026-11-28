@@ -26,10 +26,11 @@ form?.addEventListener('submit', (event) => {
   const nome = form.querySelector('[data-field="nome"]')?.value.trim();
   const tipo = form.querySelector('[data-field="tipo"]')?.value;
   const mensagem = form.querySelector('textarea')?.value.trim();
+  const { intro = 'Olá David, gostaria de pedir um orçamento.', nameLabel = 'Nome', needLabel = 'Preciso de' } = form.dataset;
   const linhas = [
-    'Olá David, gostaria de pedir um orçamento.',
-    nome ? `Nome: ${nome}` : '',
-    tipo ? `Preciso de: ${tipo}` : '',
+    intro,
+    nome ? `${nameLabel}: ${nome}` : '',
+    tipo ? `${needLabel}: ${tipo}` : '',
     mensagem ? `\n${mensagem}` : '',
   ].filter(Boolean);
   const url = `${form.action}?text=${encodeURIComponent(linhas.join('\n'))}`;

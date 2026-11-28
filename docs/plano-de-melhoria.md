@@ -125,4 +125,6 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 - [x] Fase 0: contraste do cartão "Na prática", logo em WebP (783 KB → 54 KB), favicon e apple-touch-icon com o monograma DM, fonte sem `@import`, cartão OG 1200×630, JSON-LD (Person + ProfessionalService), links no footer, ícones antigos removidos. A home agora transfere cerca de 140 KB.
 - [x] Fase 1: novo hero e posicionamento, secções Serviços (3 ofertas), Projetos (DM-AOI em destaque + ITED, Tangle, DrinkDrips, Music), Processo, Sobre, FAQ e Pedir orçamento (formulário que abre o WhatsApp com a mensagem pronta, e-mail, GitHub), botão flutuante de WhatsApp, português neutro.
 - [x] Fase 2 (parcial): case study `/projetos/dm-aoi/` com capturas reais do sistema geradas com dados fictícios.
-- [ ] Próximo: versão em inglês (`/en/`), case study do ITED com captura, screenshots reais de Tangle/DrinkDrips/Music, analytics.
+- [x] Fase 1 publicada (PR #4, 28/11/2026).
+- [x] Versão em inglês: `/en/` e `/en/projects/dm-aoi/`, seletor PT/EN, hreflang e sitemap com alternativas.
+- [ ] Próximo: case study do ITED com captura, screenshots reais de Tangle/DrinkDrips/Music, analytics, Google Search Console.
