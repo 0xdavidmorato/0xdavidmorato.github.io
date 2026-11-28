@@ -69,13 +69,13 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 ## 4. Roadmap por fases
 
 ### Fase 0 — Correções rápidas (1 sessão)
-- [ ] Corrigir o contraste do `.practice-card`.
-- [ ] Converter o logo para SVG ou WebP otimizado (< 30 KB) e criar um favicon próprio (SVG + PNG 32/180).
-- [ ] Remover os assets não usados (ou movê-los para fora do deploy).
-- [ ] Carregar as fontes com `preconnect` + `<link>` ou fazer self-host em WOFF2.
+- [x] Corrigir o contraste do `.practice-card`.
+- [x] Converter o logo para SVG ou WebP otimizado (< 30 KB) e criar um favicon próprio (SVG + PNG 32/180).
+- [x] Remover os assets não usados (ou movê-los para fora do deploy).
+- [x] Carregar as fontes com `preconnect` + `<link>` ou fazer self-host em WOFF2.
 - [ ] Imagens com `srcset`/WebP e `fetchpriority` corretos.
-- [ ] Criar um cartão OG 1200×630 e adicionar JSON-LD (Person + ProfessionalService).
-- [ ] Adicionar links de GitHub e LinkedIn no footer.
+- [x] Criar um cartão OG 1200×630 e adicionar JSON-LD (Person + ProfessionalService).
+- [x] Adicionar links de GitHub e LinkedIn no footer.
 
 ### Fase 1 — Posicionamento e copy (1–2 sessões)
 - [ ] Reescrever o hero, a meta description e o título com foco no cliente.
@@ -110,12 +110,16 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 
 ---
 
-## 5. O que preciso do David
+## 5. Decisões confirmadas (28/11/2026)
 
-1. **Mercado-alvo:** Brasil, Portugal ou ambos (define a língua, o tom e se há versão EN)?
-2. **Público:** pequenas empresas locais, startups, profissionais liberais?
-3. **Sistema Python:** nome, que problema resolve, para quem é, stack (Django/FastAPI/Flask?), screenshots, e se pode ser mostrado publicamente.
-4. **ITED:** o que é, para quem foi feito, o seu papel e o resultado.
-5. **Contactos:** WhatsApp, LinkedIn e GitHub a exibir.
-6. **Preços:** mostrar "a partir de" ou só "pedir orçamento"?
-7. Algum depoimento real de cliente ou parceiro?
+- **Mercado:** Europa toda + Brasil. A página principal fica em português neutro (sem marcas fortes de pt-PT ou pt-BR) e ganha versão em inglês (`/en/`) para o resto da Europa, que deixa de ser "escala" e passa a ser prioridade da Fase 1–2. Considerar espanhol mais tarde.
+- **Público:** pequenas empresas, startups, empresas, restaurantes, barbearias, academias, empreiteiros, eletricistas, prestadores de serviços e profissionais liberais. A copy deve usar exemplos concretos destes segmentos (agendamento, orçamentos, cardápio/menu, captação de pedidos via WhatsApp).
+- **ITED:** modelo estrutural de landing page para empresas e profissionais de telecomunicações/ITED. Deve aparecer como **template por nicho**, o que abre uma oferta escalável: landing pages modelo por segmento (barbearia, restaurante, eletricista...).
+- **Sistema Python:** `Ited-Orcamentos-Sistema` (sistema de orçamentos). Case study principal; aguardando acesso ao código.
+- **Contactos:** e-mail, WhatsApp e GitHub. Falta o número de WhatsApp.
+- **Preço:** só "Pedir orçamento".
+
+## 6. Estado
+
+- [x] Fase 0: contraste do cartão "Na prática", logo em WebP (783 KB → 54 KB), favicon e apple-touch-icon com o monograma DM, fonte sem `@import`, cartão OG 1200×630, JSON-LD (Person + ProfessionalService), links no footer, ícones antigos removidos. A home agora transfere cerca de 140 KB.
+- [ ] Fase 1: em seguida.
