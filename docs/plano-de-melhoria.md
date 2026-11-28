@@ -112,7 +112,7 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 
 ## 5. Decisões confirmadas (28/11/2026)
 
-- **Mercado:** Europa toda + Brasil. A página principal fica em português neutro (sem marcas fortes de pt-PT ou pt-BR) e ganha versão em inglês (`/en/`) para o resto da Europa, que deixa de ser "escala" e passa a ser prioridade da Fase 1–2. Considerar espanhol mais tarde.
+- **Mercado:** todo o mundo (atualizado em 28/11/2026; antes Europa + Brasil). A página principal fica em português neutro (sem marcas fortes de pt-PT ou pt-BR) e ganha versão em inglês (`/en/`) para o resto da Europa, que deixa de ser "escala" e passa a ser prioridade da Fase 1–2. Considerar espanhol mais tarde.
 - **Público:** pequenas empresas, startups, empresas, restaurantes, barbearias, academias, empreiteiros, eletricistas, prestadores de serviços e profissionais liberais. A copy deve usar exemplos concretos destes segmentos (agendamento, orçamentos, cardápio/menu, captação de pedidos via WhatsApp).
 - **ITED:** modelo estrutural de landing page para empresas e profissionais de telecomunicações/ITED. Deve aparecer como **template por nicho**, o que abre uma oferta escalável: landing pages modelo por segmento (barbearia, restaurante, eletricista...).
 - **Resultados DM-AOI:** proposta de semanas para minutos; 100+ propostas e ~50 obras em 2026; usado na BBIP (empresa onde David trabalha) e configurável para outras empresas do ramo. Código local: só descrição e capturas.
