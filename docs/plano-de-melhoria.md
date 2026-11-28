@@ -129,4 +129,5 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 - [x] Versão em inglês: `/en/` e `/en/projects/dm-aoi/`, seletor PT/EN, hreflang e sitemap com alternativas.
 - [x] Versão em inglês publicada (PR #5).
 - [x] Capturas reais de Tangle, SpeakFlow, DrinkDrips e Inglês com Música nos cards (renderizados localmente a partir dos repositórios); SpeakFlow adicionado como projeto; descrições corrigidas.
-- [ ] Próximo: captura do ITED (repositório por indicar), link público do SpeakFlow, analytics, Google Search Console.
+- [x] Captura do ITED e link público do SpeakFlow.
+- [ ] Próximo: analytics, Google Search Console.
