@@ -127,4 +127,6 @@ Páginas novas: `/projetos/<slug>/`, uma por case study, que também ajudam no S
 - [x] Fase 2 (parcial): case study `/projetos/dm-aoi/` com capturas reais do sistema geradas com dados fictícios.
 - [x] Fase 1 publicada (PR #4, 28/11/2026).
 - [x] Versão em inglês: `/en/` e `/en/projects/dm-aoi/`, seletor PT/EN, hreflang e sitemap com alternativas.
-- [ ] Próximo: case study do ITED com captura, screenshots reais de Tangle/DrinkDrips/Music, analytics, Google Search Console.
+- [x] Versão em inglês publicada (PR #5).
+- [x] Capturas reais de Tangle, SpeakFlow, DrinkDrips e Inglês com Música nos cards (renderizados localmente a partir dos repositórios); SpeakFlow adicionado como projeto; descrições corrigidas.
+- [ ] Próximo: captura do ITED (repositório por indicar), link público do SpeakFlow, analytics, Google Search Console.
